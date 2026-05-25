@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor{
+    width: 700px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p{
+    text-align: center;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.datos{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.datos input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th{
+    background: #6c63ff;
+    color: white;
+    padding: 12px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+td input{
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.botones{
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calcular{
+    background: #6c63ff;
+}
+
+.guardar{
+    background: #28a745;
+}
+
+.limpiar{
+    background: #dc3545;
+}
+
+.anterior{
+    background: orange;
+}
+
+.siguiente{
+    background: #17a2b8;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+#resultado{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
